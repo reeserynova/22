@@ -1,0 +1,9 @@
+{
+  "name": "V3R Health Application",
+  "description": "An MVP for a comprehensive health application featuring a document center, doctor directory, consultation system, symptom checker, medication reminders, and a personal dashboard.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
